@@ -51,3 +51,4 @@ https://openapi.baidu.com/oauth/2.0/login_success#expires_in=2592000&access_toke
 
 第【4】步获得的accessToken有效期为一个月，失效后再次访问【4】的链接即可获得新accessToken
 
+BaiduPCS-Go setastoken xxxxxxxxx
